@@ -1,0 +1,25 @@
+[project]
+name = "peekguard"
+version = "0.1.0"
+description = "Replays an A/B test, shows when stopping early would have fooled you, and gives a safe stopping rule"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Ahmad Kashif" }]
+dependencies = ["numpy>=2"]
+
+[project.scripts]
+peekguard = "peekguard.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/peekguard"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

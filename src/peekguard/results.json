@@ -1,0 +1,261 @@
+{
+ "scale": {
+  "chosen": 2.0,
+  "found": {
+   "0.5": 0.4435668789808917,
+   "1": 0.4587261146496815,
+   "2": 0.4587261146496815,
+   "4": 0.43581210191082803,
+   "8": 0.3965923566878982,
+   "16": 0.33953821656050964,
+   "32": 0.25796178343949056,
+   "64": 0.16429936305732482,
+   "128": 0.08390127388535032
+  }
+ },
+ "held_out": {
+  "experiments": 38,
+  "series": 197,
+  "looks": 13394
+ },
+ "no_difference": {
+  "stop at the first p < 0.05": {
+   "called": 0.31494923857868024,
+   "wrong_side": 0.15675634517766487,
+   "time": 0.7794642975525168
+  },
+  "wait for the planned end": {
+   "called": 0.05023350253807107,
+   "wrong_side": 0.024923857868020274,
+   "time": 1.0
+  },
+  "p < 0.001 before the end, 0.05 at the end": {
+   "called": 0.05674111675126902,
+   "wrong_side": 0.028147208121827406,
+   "time": 0.9924645215275756
+  },
+  "0.05 divided by the number of looks": {
+   "called": 0.010832487309644648,
+   "wrong_side": 0.005253807106598987,
+   "time": 0.9931889977372662
+  },
+  "peekguard, planned end": {
+   "called": 0.04975634517766498,
+   "wrong_side": 0.024802030456852753,
+   "time": 0.9896439353266994
+  },
+  "peekguard, no planned end": {
+   "called": 0.015954314720812154,
+   "wrong_side": 0.008030456852791858,
+   "time": 0.9906143648933613
+  },
+  "three looks in a row with p < 0.05": {
+   "called": 0.1815583756345177,
+   "wrong_side": 0.09052791878172589,
+   "time": 0.8914675976402902
+  }
+ },
+ "real_difference": {
+  "stop at the first p < 0.05": {
+   "called": 0.8983451776649747,
+   "wrong_side": 0.022228426395939076,
+   "time": 0.439092570175451
+  },
+  "wait for the planned end": {
+   "called": 0.8000355329949238,
+   "wrong_side": 0.0,
+   "time": 1.0
+  },
+  "p < 0.001 before the end, 0.05 at the end": {
+   "called": 0.802964467005076,
+   "wrong_side": 0.0002639593908629443,
+   "time": 0.847758509734286
+  },
+  "0.05 divided by the number of looks": {
+   "called": 0.4013451776649745,
+   "wrong_side": 0.0002741116751269037,
+   "time": 0.8549917854309442
+  },
+  "peekguard, planned end": {
+   "called": 0.772314720812183,
+   "wrong_side": 5.076142131979695e-06,
+   "time": 0.7643242346722097
+  },
+  "peekguard, no planned end": {
+   "called": 0.4746040609137052,
+   "wrong_side": 0.0001979695431472082,
+   "time": 0.8200627782854751
+  },
+  "three looks in a row with p < 0.05": {
+   "called": 0.8401269035532998,
+   "wrong_side": 0.004563451776649749,
+   "time": 0.5532407762494747
+  }
+ },
+ "returning_people_no_difference": {
+  "stop at the first p < 0.05": 0.2525,
+  "wait for the planned end": 0.056,
+  "p < 0.001 before the end, 0.05 at the end": 0.058,
+  "0.05 divided by the number of looks": 0.0115,
+  "peekguard, planned end": 0.032,
+  "peekguard, no planned end": 0.0055
+ },
+ "asos_held_out": {
+  "stop at the first p < 0.05": {
+   "series": 197,
+   "called": 123,
+   "held": 52,
+   "not_held": 71,
+   "other_side": 27,
+   "at_the_end": 54,
+   "time": 0.550341547636664,
+   "not_held_range": [
+    0.4588993967575719,
+    0.6916067577282531
+   ]
+  },
+  "wait for the planned end": {
+   "series": 197,
+   "called": 54,
+   "held": 54,
+   "not_held": 0,
+   "other_side": 0,
+   "at_the_end": 54,
+   "time": 1.0,
+   "not_held_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "p < 0.001 before the end, 0.05 at the end": {
+   "series": 197,
+   "called": 70,
+   "held": 53,
+   "not_held": 17,
+   "other_side": 4,
+   "at_the_end": 54,
+   "time": 0.8401310371094401,
+   "not_held_range": [
+    0.12495719178082192,
+    0.3728813559322034
+   ]
+  },
+  "0.05 divided by the number of looks": {
+   "series": 197,
+   "called": 48,
+   "held": 30,
+   "not_held": 18,
+   "other_side": 4,
+   "at_the_end": 54,
+   "time": 0.8348061225265877,
+   "not_held_range": [
+    0.19512195121951215,
+    0.6052830940988835
+   ]
+  },
+  "peekguard, planned end": {
+   "series": 197,
+   "called": 76,
+   "held": 51,
+   "not_held": 25,
+   "other_side": 4,
+   "at_the_end": 54,
+   "time": 0.8376180541413402,
+   "not_held_range": [
+    0.19999999999999996,
+    0.46376811594202894
+   ]
+  },
+  "peekguard, no planned end": {
+   "series": 197,
+   "called": 52,
+   "held": 32,
+   "not_held": 20,
+   "other_side": 7,
+   "at_the_end": 54,
+   "time": 0.8292245986735587,
+   "not_held_range": [
+    0.2181194295900178,
+    0.5918367346938775
+   ]
+  },
+  "three looks in a row with p < 0.05": {
+   "series": 197,
+   "called": 79,
+   "held": 47,
+   "not_held": 32,
+   "other_side": 7,
+   "at_the_end": 54,
+   "time": 0.7601461053444502,
+   "not_held_range": [
+    0.24390243902439024,
+    0.5641176470588234
+   ]
+  }
+ },
+ "asos_all": {
+  "stop at the first p < 0.05": {
+   "series": 354,
+   "called": 224,
+   "held": 102,
+   "not_held": 122,
+   "other_side": 39,
+   "at_the_end": 105,
+   "time": 0.5395235691153559
+  },
+  "wait for the planned end": {
+   "series": 354,
+   "called": 105,
+   "held": 105,
+   "not_held": 0,
+   "other_side": 0,
+   "at_the_end": 105,
+   "time": 1.0
+  },
+  "p < 0.001 before the end, 0.05 at the end": {
+   "series": 354,
+   "called": 134,
+   "held": 103,
+   "not_held": 31,
+   "other_side": 9,
+   "at_the_end": 105,
+   "time": 0.8211629648589119
+  },
+  "0.05 divided by the number of looks": {
+   "series": 354,
+   "called": 96,
+   "held": 64,
+   "not_held": 32,
+   "other_side": 9,
+   "at_the_end": 105,
+   "time": 0.8202086690371189
+  },
+  "peekguard, planned end": {
+   "series": 354,
+   "called": 137,
+   "held": 100,
+   "not_held": 37,
+   "other_side": 8,
+   "at_the_end": 105,
+   "time": 0.8300469192279626
+  },
+  "peekguard, no planned end": {
+   "series": 354,
+   "called": 103,
+   "held": 68,
+   "not_held": 35,
+   "other_side": 12,
+   "at_the_end": 105,
+   "time": 0.8120310720075324
+  },
+  "three looks in a row with p < 0.05": {
+   "series": 354,
+   "called": 150,
+   "held": 93,
+   "not_held": 57,
+   "other_side": 9,
+   "at_the_end": 105,
+   "time": 0.7382857210154654
+  }
+ }
+}
